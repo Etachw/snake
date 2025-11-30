@@ -1,0 +1,10 @@
+{
+    "cmake.sourceDirectory": "/home/ech9/vsporjects/snake",
+    "files.associations": {
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "utarray.h": "c",
+        "stddef.h": "c",
+        "sdl.h": "c"
+    }
+}

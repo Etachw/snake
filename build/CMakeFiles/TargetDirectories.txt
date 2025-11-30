@@ -1,0 +1,3 @@
+/home/ech9/vsporjects/snake/build/CMakeFiles/snake.dir
+/home/ech9/vsporjects/snake/build/CMakeFiles/edit_cache.dir
+/home/ech9/vsporjects/snake/build/CMakeFiles/rebuild_cache.dir

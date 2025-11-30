@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/ech9/vsporjects/snake/build",
+  "command": "/usr/bin/gcc -I/home/ech9/vsporjects/snake/include -I/usr/include/SDL2 -g -std=gnu11 -o CMakeFiles/snake.dir/main.c.o -c /home/ech9/vsporjects/snake/main.c",
+  "file": "/home/ech9/vsporjects/snake/main.c"
+},
+{
+  "directory": "/home/ech9/vsporjects/snake/build",
+  "command": "/usr/bin/gcc -I/home/ech9/vsporjects/snake/include -I/usr/include/SDL2 -g -std=gnu11 -o CMakeFiles/snake.dir/MainWindow.c.o -c /home/ech9/vsporjects/snake/MainWindow.c",
+  "file": "/home/ech9/vsporjects/snake/MainWindow.c"
+}
+]
